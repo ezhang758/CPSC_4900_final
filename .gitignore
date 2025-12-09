@@ -1,0 +1,9 @@
+*.txt
+*.png
+results/
+figures/
+scripts/output/
+c2s_api_testing/
+c2s_datasets_cell_type/
+__pycache__
+.vscode/
